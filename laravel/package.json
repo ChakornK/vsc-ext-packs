@@ -1,0 +1,19 @@
+{
+  "name": "laravel-ext-pack",
+  "displayName": "Laravel Development Extensions (ChakornK)",
+  "description": "Useful extensions for Laravel development",
+  "publisher": "chakornk",
+  "version": "1.0.1",
+  "engines": {
+    "vscode": "^1.106.0"
+  },
+  "categories": [
+    "Extension Packs"
+  ],
+  "extensionPack": [
+    "amiralizadeh9480.laravel-extra-intellisense",
+    "bmewburn.vscode-intelephense-client",
+    "laravel.vscode-laravel",
+    "st-pham.php-refactor-tool"
+  ]
+}
